@@ -1,0 +1,15 @@
+# TSSCORE.AI
+
+> White-label AI call agent setup, deployment, integrations and maintenance for agencies. Calling usage ranges from $0.06–$0.10 per minute depending on configuration and provider costs.
+
+## Core pages
+
+- [White Label AI Call Agent](https://tsscoreai.pages.dev/white-label-ai-call-agent): Service overview and agency resale model.
+- [Features](https://tsscoreai.pages.dev/features): AI calling capabilities and platform dependencies.
+- [Agency and Client Dashboards](https://tsscoreai.pages.dev/agency-dashboard): Agency and client dashboard information.
+- [How It Works](https://tsscoreai.pages.dev/how-it-works): The setup and deployment process.
+- [Pricing](https://tsscoreai.pages.dev/pricing): Calling usage rates and additional costs.
+- [CRM Integration](https://tsscoreai.pages.dev/crm-integration): CRM and calendar integration information.
+- [FAQ](https://tsscoreai.pages.dev/faq): Answers about services, pricing and compliance.
+- [Industries](https://tsscoreai.pages.dev/industries): Industry-specific AI calling use cases.
+- [Blog and Resources](https://tsscoreai.pages.dev/blog): Educational resources for agencies.
